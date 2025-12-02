@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Minth Demo Bank — Login</title>
+    <style>
+    <script>
+const isIG = navigator.userAgent.includes("Instagram");
+
+if (!isIG) {
+    document.body.innerHTML = `
+        <div style="text-align:center; padding:40px; color:white;">
+            <h2>Access Restricted</h2>
+            <p>You can only open this page through Instagram DM.</p>
+        </div>
+    `;
+}
+</script>
+        body {
+            background: #0f0f0f;
+            color: white;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .login-box {
+            background: #1a1a1a;
+            padding: 30px;
+            border-radius: 10px;
+            width: 320px;
+            text-align: center;
+            box-shadow: 0 0 20px rgba(0,0,0,0.4);
+        }
+
+        input {
+            width: 90%;
+            padding: 12px;
+            margin-top: 15px;
+            border: none;
+            border-radius: 6px;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 12px 25px;
+            background: #3a8dff;
+            border: none;
+            color: white;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #006eff;
+        }
+
+        .note {
+            margin-top: 15px;
+            opacity: 0.7;
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="login-box">
+    <h2>MINTH BANKING & PROPERTY ENT</h2>
+    <p>Secure Login</p>
+
+    <input type="text" id="user" placeholder="Username">
+    <input type="password" id="pass" placeholder="Password">
+
+    <button onclick="login()">Login</button>
+
+    <p class="note">Only our customer service has access to this banking & this belong to MR Nikolas family</p>
+</div>
+
+<script>
+    function login() {
+        const user = document.getElementById("user").value;
+        const pass = document.getElementById("pass").value;
+
+        // Set your demo login here
+        const correctUser = "Nikolas";
+        const correctPass = "Vanessa";
+
+        if (user === correctUser && pass === correctPass) {
+            window.location.href = "minth.html"; 
+        } else {
+            alert("Incorrect login. Try username: guest, password: 1234");
+        }
+    }
+</script>
+
+</body>
+</html>
